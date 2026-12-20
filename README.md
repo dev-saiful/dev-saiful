@@ -1,7 +1,7 @@
 <div align="center">
   
 # 👋 Hi, I'm Saiful Islam
-### GenAI Backend Developer | MERN Stack
+### AI Powered Software Engineer
 
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-dev--saiful.me-blue?style=for-the-badge&logo=google-chrome)](https://saiful.vercel.app/)
@@ -17,7 +17,7 @@
 
 ## 🚀 About Me
 
-I'm a **GenAI Software Developer** from Bangladesh 🇧🇩 with a passion for building intelligent backend systems and AI-powered applications.I focus on developing scalable backend solutions, implementing generative AI features, and creating robust APIs for modern applications.
+I'm a **AI Powered Software Engineer** from Bangladesh 🇧🇩 with a passion for building intelligent backend systems and AI-powered applications.I focus on developing scalable backend solutions, implementing generative AI features, and creating robust APIs for modern applications.
 
 - 🔭 **Currently Working On:** [InteliTalk](https://intelitalk.vercel.app/) - AI ChatBot for University Environments
 - 🌱 **Learning:** Next.js, Advanced GenAI Techniques, LangChain, Vector Databases
